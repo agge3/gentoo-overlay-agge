@@ -41,7 +41,7 @@ src_configure() {
 	local emesonargs=(
 		-Dwayland=enabled
 		-Dimdkit=false
-		-Dxcb=disabled
+		-Dxcb=enabled
 		$(meson_use drun)
 		$(meson_use windowmode window)
 		$(meson_feature test check)
